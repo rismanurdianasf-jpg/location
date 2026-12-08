@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '0 3 * * *'   # Daily 03:00 UTC
+    - cron: '30 23 * * *'   # 06:30 WIB (23:30 UTC previous day)
+    - cron: '0 10 * * *'    # 17:00 WIB (10:00 UTC)
   workflow_dispatch:
 
 jobs:
